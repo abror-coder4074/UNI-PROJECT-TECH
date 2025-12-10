@@ -8,7 +8,6 @@ import { useEffect, useState } from "react"
 import axios from "axios"
 import { Context } from "./context/context"
 import { languages } from "./data/languages"
-import UPTCourses from "./pages/uptedu"
 
 const App = () => {
 
@@ -88,8 +87,7 @@ const App = () => {
                         <Route path="/" element={<Main/>} />
                         <Route path="/projects" element={<Portfolio/>} />
                         <Route path="/about" element={<About/>} />
-                        <Route path="/uptedu" element={<UPTCourses/>} />
-                     </Routes>
+                    </Routes>
 
                     <Footer/>
 

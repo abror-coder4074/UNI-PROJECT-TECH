@@ -40,8 +40,8 @@ const Footer = () => {
                     <div>
                         <p className="text-lg ">{contactUs[language.index]}</p>
                         <div className="mt-[10px] flex flex-col gap-3">
-                            <a className="hover:underline" target="_blank" href="https://t.me/uni_projects_tech">
-                                t.me/@uni_projects_tech
+                            <a className="hover:underline" target="_blank" href="https://t.me/unpt1">
+                                t.me/@unpt1
                             </a>
                             <div className="hidden lg:flex w-full lg:w-fit justify-end">
                                 <p onClick={()=>document.getElementById('modal').showModal()} className="btn text-[#121212] bg-[#22C1ED] hover:bg-[#329fbd]">{orderBtn[language.index]} <i class="fa-solid text-[#121212] fa-chevron-right"></i></p>
